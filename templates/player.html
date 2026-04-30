@@ -1,0 +1,18 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+    <title>{{ video }}</title>
+</head>
+<body>
+
+<a class="back-link" href="/">← Retour</a>
+
+<h1 class="title">{{ video }}</h1>
+
+<video class="player" controls>
+    <source src="/video/{{ video }}" type="video/mp4">
+</video>
+
+</body>
+</html>

@@ -1,0 +1,20 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+    <title>RaspberryPiZero2wStream</title>
+</head>
+<body>
+
+<h1 class="title">Mes vidéos</h1>
+
+<ul class="video-list">
+    {% for v in videos %}
+        <li>
+            <a class="video-item" href="/watch/{{ v }}">{{ v }}</a>
+        </li>
+    {% endfor %}
+</ul>
+
+</body>
+</html>
